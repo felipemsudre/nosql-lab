@@ -1,4 +1,4 @@
-# nosql-lab - Catálogo Aprenda+ com MongoDB
+# nosql-lab
 
 Catálogo de cursos da Aprenda+ feito com MongoDB, Python e PyMongo.
 
